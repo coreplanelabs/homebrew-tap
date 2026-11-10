@@ -12,8 +12,8 @@ class Polylane < Formula
   homepage "https://polylane.com"
   # Scoped npm tarball URL. Note the tarball filename after `/-/` uses the
   # unscoped basename (polylane), not the full scoped name.
-  url "https://registry.npmjs.org/@coreplane/polylane/-/polylane-0.2.53.tgz"
-  sha256 "8b3e1271e300890a751bb30ceffe7d8b1305c09efd2e058e5271977b2f017ad8"
+  url "https://registry.npmjs.org/@coreplane/polylane/-/polylane-0.2.54.tgz"
+  sha256 "e21a59a185b39b0ce782c5b406d53a4e759675ce95516781e5458bd0be1e550e"
   license "MIT"
 
   depends_on "node"
